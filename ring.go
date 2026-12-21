@@ -13,7 +13,7 @@ func main() {
 
 	// data = data.Next()
 	// data.Value = "Value 2"
-	
+
 	// data = data.Next()
 	// data.Value = "Value 3"
 
